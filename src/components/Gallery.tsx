@@ -11,7 +11,7 @@ import travelAppImg from "@/assets/Travel Planning App.png";
 const galleryData = [
   {
     id: 1,
-    title: "Mobile Banking App",
+    title: "PayPop Mobile Banking App",
     category: "Mobile App Design",
     description: "Modern banking app interface with clean design and intuitive user experience",
     image: mobileBankingImg,
@@ -47,9 +47,9 @@ const galleryData = [
   },
   {
     id: 5,
-    title: "Travel Planning App",
+    title: "EcoTrack – Smart Waste Management System",
     category: "Mobile App Design",
-    description: "Travel planning app with beautiful imagery and seamless booking experience",
+    description: " UI/UX using Figma, focusing on usability, clarity, and sustainability.",
     image: travelAppImg,
     tools: ["Figma"],
     type: "mobile"
@@ -110,6 +110,7 @@ export default function GalleryNew() {
           >
             <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
               UI/UX Gallery
+           
             </h2>
             <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
               A showcase of my design work including mobile apps, web interfaces, and user experience designs
@@ -188,7 +189,7 @@ export default function GalleryNew() {
             className="text-center mt-12"
           >
             <motion.a
-              href="https://www.figma.com/@himaya"
+              href="https://www.figma.com/files/team/1359588636328624575/recents-and-sharing?fuid=1359588633870272157"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center px-6 py-3 rounded-lg bg-gradient-to-r from-purple-500 to-blue-600 hover:from-purple-600 hover:to-blue-700 text-white font-medium transition-all"

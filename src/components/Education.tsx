@@ -37,10 +37,10 @@ const educationData = [
   },
   {
     id: 4,
-    degree: "G.C.E. Ordinary Level (O/L)",
+    degree: "G.C.E. Advance Level (A/L) - Physical Science Stream",
     institution: "Ananda College",
     location: "Colombo, Sri Lanka",
-    duration: "2006 – 2016",
+    duration: "2017 – 2019",
     description: "Completed secondary education with strong performance in mathematics and science subjects.",
     logo: anandaLogo
   }

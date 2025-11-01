@@ -8,7 +8,8 @@ import recipeImg from "@/assets/projects/recipe-finder.jpg";
 import libraryImg from "@/assets/projects/library-system.jpg";
 import houseImg from "@/assets/projects/house-prediction.jpg";
 import habitImg from "@/assets/projects/habit-tracker.jpg";
-
+import learnImg from "@/assets/E-Learning Platform.png";
+import expenseImg from "@/assets/Travel Planning App.png";
 const projectsData = [
   {
     id: 1,
@@ -16,8 +17,8 @@ const projectsData = [
     description: "A comprehensive warehouse management application built with modern web technologies. Features real-time inventory tracking, order management, and analytics dashboard.",
     image: warehouseImg,
     technologies: ["React", "Node.js", "MongoDB", "Express", "Tailwind CSS"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://github.com/Vihangihimaya/warehouse-app.git",
+    githubUrl: "https://github.com/Vihangihimaya/warehouse-app.git",
     featured: true
   },
   {
@@ -26,8 +27,8 @@ const projectsData = [
     description: "Advanced security monitoring system with real-time alerts, video surveillance integration, and comprehensive reporting features.",
     image: secuvisionImg,
     technologies: ["React", "TypeScript", "Firebase", "Material-UI"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://github.com/Amhar-code/SecuVision.git",
+    githubUrl: "https://github.com/Amhar-code/SecuVision.git",
     featured: true
   },
   {
@@ -36,8 +37,8 @@ const projectsData = [
     description: "A recipe discovery platform with search functionality, meal planning features, and nutritional information integration.",
     image: recipeImg,
     technologies: ["React", "JavaScript", "API Integration", "CSS3"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://github.com/Vihangihimaya/Recipe-Finder-Web-Application.git",
+    githubUrl: "https://github.com/Vihangihimaya/Recipe-Finder-Web-Application.git",
     featured: false
   },
   {
@@ -46,8 +47,8 @@ const projectsData = [
     description: "Digital library system with book cataloging, member management, borrowing tracking, and automated notifications.",
     image: libraryImg,
     technologies: ["PHP", "MySQL", "Bootstrap", "JavaScript"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://github.com/Vihangihimaya/Library_Managment_System-.git",
+    githubUrl: "https://github.com/Vihangihimaya/Library_Managment_System-.git",
     featured: false
   },
   {
@@ -56,8 +57,8 @@ const projectsData = [
     description: "Machine learning application for predicting house prices based on various features using regression models and data analysis.",
     image: houseImg,
     technologies: ["Python", "Scikit-learn", "Pandas", "Flask", "NumPy"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://github.com/Vihangihimaya/House-Price-Prediction-.git",
+    githubUrl: "https://github.com/Vihangihimaya/House-Price-Prediction-.git",
     featured: false
   },
   {
@@ -66,10 +67,33 @@ const projectsData = [
     description: "Personal habit tracking application with progress visualization, streaks, reminders, and goal-setting capabilities.",
     image: habitImg,
     technologies: ["React", "TypeScript", "LocalStorage", "Chart.js"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://github.com/Vihangihimaya/Habit-Tracker-Website.git",
+    githubUrl: "https://github.com/Vihangihimaya/Habit-Tracker-Website.git",
+    featured: false
+  },
+   {
+    id: 7,
+    title: "Graduate Studies Application",
+    description: "Implemented secure authentication, role management, and reporting to improve efficiency",
+    image: learnImg,
+    technologies: ["React", "TypeScript", "LocalStorage", "Chart.js"],
+    liveUrl: "https://github.com/Sachindu-Nethmin/FOG-SM.git",
+    githubUrl: "https://github.com/Sachindu-Nethmin/FOG-SM.git",
+    featured: false
+  },
+  {
+    id: 8,
+    title: "Expense Tracker Application",
+    description: "The Expense Tracker App helps users track and manage their daily expenses easily.",
+    image: expenseImg,
+    technologies: ["React", "TypeScript", "LocalStorage", "Chart.js"],
+    liveUrl: "https://github.com/Ishanshehara/Expense-Tracker-.git",
+    githubUrl: "https://github.com/Ishanshehara/Expense-Tracker-.git",
     featured: false
   }
+
+
+
 ];
 
 const containerVariants = {
