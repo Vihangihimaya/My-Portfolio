@@ -1,0 +1,22 @@
+{
+  "name": "Himaya Meedumee Portfolio",
+  "short_name": "HM Portfolio",
+  "description": "Full-Stack Developer & UI/UX Designer Portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

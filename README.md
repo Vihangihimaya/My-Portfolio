@@ -1,24 +1,3 @@
-# Welcome to your Lovable project
-
-## Project info
-
-**URL**: https://lovable.dev/projects/cccaca40-d386-449c-bde7-79e77e1b4ec3
-
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/cccaca40-d386-449c-bde7-79e77e1b4ec3) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
 Follow these steps:
 
@@ -71,3 +50,92 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
+---
+
+# Himaya Meedumee – Portfolio
+
+React + TypeScript portfolio built with Vite, Tailwind CSS, shadcn/ui, Framer Motion, and tsparticles.
+
+## Tech stack
+
+- React 18 + TypeScript (Vite)
+- Tailwind CSS (dark mode: class)
+- shadcn/ui (Radix primitives)
+- Framer Motion (animations)
+- React Icons / Lucide Icons
+- tsparticles (hero background)
+
+## Dependencies installed
+
+Runtime:
+- framer-motion
+- react-icons, lucide-react
+- react-router-dom
+- @tanstack/react-query
+- react-hook-form, zod
+- date-fns
+- embla-carousel-react
+- recharts
+- sonner, vaul
+- tsparticles, react-tsparticles, tsparticles-slim
+- shadcn/ui + Radix UI packages (@radix-ui/*)
+
+Dev/Build:
+- vite, @vitejs/plugin-react-swc
+- typescript
+- tailwindcss, postcss, autoprefixer, tailwindcss-animate
+- eslint (+ plugins)
+
+## Run locally (Windows PowerShell)
+
+```powershell
+npm install
+npm run dev
+```
+
+## Build and preview
+
+```powershell
+npm run build
+npm run preview
+```
+
+## Deploy to Vercel
+
+1. Push to GitHub.
+2. Import the repo at https://vercel.com/new.
+3. Framework: Vite, Build: `npm run build`, Output: `dist`.
+4. Deploy.
+
+CLI:
+```powershell
+npm i -g vercel
+vercel login
+vercel --prod
+```
+
+## Push to GitHub
+
+```powershell
+git add .
+git commit -m "chore: update portfolio and docs"
+git push origin main
+```
+
+If starting from scratch (no repo yet):
+
+```powershell
+git init
+git branch -M main
+
+# Create a Node .gitignore
+npx gitignore node
+
+git add .
+git commit -m "feat: initial React site (with GoFileHelper)"
+
+# Create an empty GitHub repo (no README/license), then set your remote
+git remote add origin https://github.com/USER/REPO.git
+git push -u origin main
+```
